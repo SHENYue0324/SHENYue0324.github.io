@@ -1,0 +1,40 @@
+{
+  "hong-kong--hong-kong": {
+    "people": [],
+    "photos": [
+      {"id":"hk-sea-sunny","name":"Sunny sea view at Hong Kong Victoria Harbor","file":"travel-journal/hong-kong--hong-kong/hk-sea-sunny.jpg","width":1080,"height":1378,"location":"Victoria Harbor","date":"2023"},
+      {"id":"hk-museum-art","name":"Photo taken at the Hong Kong Museum of Art","file":"travel-journal/hong-kong--hong-kong/hk-museum-art.jpg","width":1080,"height":1864,"location":"Hong Kong Museum of Art","date":"2023"},
+      {"id":"hk-central","name":"Central ferris wheel in Hong Kong","file":"travel-journal/hong-kong--hong-kong/hk-central.jpg","width":1080,"height":1080,"location":"Central","date":"2023"}
+    ],
+    "comments": [],
+    "hidden": []
+  },
+  "macau--macau": {
+    "people": [],
+    "photos": [
+      {"id":"um-library","name":"Wu Yee Sun Library at the University of Macau","file":"travel-journal/macau--macau/um-library.jpg","width":4524,"height":2036,"location":"University of Macau, Wu Yee Sun Library","date":"Undergraduate years"},
+      {"id":"um-moon-flower","name":"Moon and flowers at the University of Macau","file":"travel-journal/macau--macau/um-moon-flower.jpg","width":1080,"height":2130,"location":"University of Macau","date":"Undergraduate years"},
+      {"id":"um-graduation","name":"Graduation photo at the University of Macau","file":"travel-journal/macau--macau/um-graduation.jpg","width":593,"height":1080,"location":"University of Macau","date":"Graduation"}
+    ],
+    "comments": [],
+    "hidden": []
+  },
+  "shenzhen--shenzhen": {
+    "people": [],
+    "photos": [
+      {"id":"shenzhen-lianhuashan","name":"Portrait at Lianhuashan in Shenzhen","file":"travel-journal/shenzhen--shenzhen/shenzhen-lianhuashan.jpg","width":2592,"height":4608,"location":"Lianhuashan Park","date":"2024"},
+      {"id":"shenzhen-portrait-2024","name":"Professional portrait in 2024","file":"travel-journal/shenzhen--shenzhen/shenzhen-portrait-2024.jpg","width":4424,"height":5530,"location":"Shenzhen","date":"2024"}
+    ],
+    "comments": [],
+    "hidden": []
+  },
+  "daqing--daqing": {
+    "people": [],
+    "photos": [
+      {"id":"daqing-winter","name":"Snow in Daqing","file":"travel-journal/daqing--daqing/daqing-winter.jpg","width":960,"height":1920,"location":"Daqing","date":"Winter"},
+      {"id":"daqing-spring","name":"Flowers in Daqing","file":"travel-journal/daqing--daqing/daqing-spring.jpg","width":4524,"height":2036,"location":"Daqing","date":"Spring"}
+    ],
+    "comments": [],
+    "hidden": []
+  }
+}
